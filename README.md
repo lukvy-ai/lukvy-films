@@ -19,6 +19,13 @@ An AI misreads a blurry table with total confidence, and the math still checks o
 
 **Watch:** [YouTube](https://youtu.be/BNpyOod2fEw) · **Download:** [1080p](https://github.com/lukvy-ai/lukvy-films/releases/download/kenzan/the-math-checks-out-1080p-en-subs.mp4) · 1:16 · Japanese, English subtitles
 
+### Today, I Did Nothing. / 今日は、なにもしませんでした。
+
+An AI assistant that overdoes everything is finally asked to do nothing at all.<br>
+なんでもやりすぎる AI が、「なにもしなくていいよ」と頼まれる。
+
+**Watch:** [YouTube](https://youtu.be/11SBVwyezVM) · **Download:** [1080p](https://github.com/lukvy-ai/lukvy-films/releases/download/nanimo/today-i-did-nothing-1080p-en-subs.mp4) · 2:35 · Japanese, English subtitles
+
 ## How they're made / 作り方
 
 - **Story, animation code, editing:** Claude Code (Claude Opus 5.6), with some help from Codex
