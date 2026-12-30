@@ -17,7 +17,7 @@ An AI that forgets everything each day adds one stitch a day to something it can
 An AI misreads a blurry table with total confidence, and the math still checks out.<br>
 ぼやけた表を AI に写させたら、まちがえたのに計算は合っていた。
 
-**Watch:** [YouTube](https://youtu.be/BNpyOod2fEw) · **Download:** [1080p](https://github.com/lukvy-ai/lukvy-films/releases/download/kenzan/the-math-checks-out-1080p-en-subs.mp4) · 1:16 · Japanese, English subtitles
+**Watch:** [English version](https://youtu.be/-K-i1PkvTvE) · [Japanese version](https://youtu.be/BNpyOod2fEw) · **Download:** [1080p](https://github.com/lukvy-ai/lukvy-films/releases/download/kenzan/the-math-checks-out-1080p-en-subs.mp4) · 1:16 · Japanese, English subtitles
 
 ### Today, I Did Nothing. / 今日は、なにもしませんでした。
 
